@@ -4,7 +4,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/":
             status = 200
-            body = b"Hello from my DevOps app v2!\n"
+            body = b"Hello from my DevOps app!\n"
         elif self.path == "/health":
             status = 200
             body = b"OK\n"
