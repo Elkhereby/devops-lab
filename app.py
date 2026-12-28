@@ -8,6 +8,9 @@ class Handler(BaseHTTPRequestHandler):
         elif self.path == "/health":
             status = 200
             body = b"OK\n"
+        elif self.path == "/version":
+            status = 200
+            body = b"1.0.0\n"
         else:
             status = 404
             body = b"Not found\n"
